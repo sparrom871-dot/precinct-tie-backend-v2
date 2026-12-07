@@ -1,0 +1,109 @@
+++ git rev-parse HEAD
++ commit=eca32a0a3f41d9c6400884f4dc326bf7072213fb
++ git diff --quiet
++ git diff --cached --quiet
++ git status --short
++ sha256sum /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/examples/synthetic.csv
+13ed4acc8f9c1f8ad6e85da93b723343ff2a3f37c5efb1c2a70d509336604e03  /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/examples/synthetic.csv
++ command -v python
+/home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/.venv/bin/python
++ python --version
+Python 3.12.16
++ python -m pip freeze
+annotated-types==0.8.0
+anyio==4.14.2
+certifi==2026.11.20
+click==8.5.1
+coverage==7.18.0
+fastapi==0.115.12
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.21
+iniconfig==2.3.1
+numpy==2.3.5
+packaging==26.4
+pluggy==1.7.0
+precinct-tie-analysis @ file:///home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pytest==8.4.2
+pytest-cov==7.0.0
+python-multipart==0.0.22
+starlette==0.46.2
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+uvicorn==0.34.3
++ docker version
+Client: Docker Engine - Community
+ Version:           29.4.2
+ API version:       1.54
+ Go version:        go1.26.2
+ Git commit:        055a478
+ Built:             Fri May  1 10:24:04 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server: Docker Engine - Community
+ Engine:
+  Version:          29.4.2
+  API version:      1.54 (minimum version 1.40)
+  Go version:       go1.26.2
+  Git commit:       d329809
+  Built:            Fri May  1 10:24:04 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
++ docker pull sparrom871/precinct-tie-backend-v2:0.1.0
+0.1.0: Pulling from sparrom871/precinct-tie-backend-v2
+Digest: sha256:c772010c2378bf36133f0689eac4606ca93a25a39ead6fd642fb132ac921b231
+Status: Image is up to date for sparrom871/precinct-tie-backend-v2:0.1.0
+docker.io/sparrom871/precinct-tie-backend-v2:0.1.0
++ docker image inspect --format '{{json .RepoDigests}}' sparrom871/precinct-tie-backend-v2:0.1.0
+["project@sha256:c772010c2378bf36133f0689eac4606ca93a25a39ead6fd642fb132ac921b231","sparrom871/precinct-tie-backend-v2@sha256:c772010c2378bf36133f0689eac4606ca93a25a39ead6fd642fb132ac921b231"]
+++ docker image inspect --format '{{index .Config.Labels "org.opencontainers.image.revision"}}' sparrom871/precinct-tie-backend-v2:0.1.0
++ image_commit=eca32a0a3f41d9c6400884f4dc326bf7072213fb
++ [[ eca32a0a3f41d9c6400884f4dc326bf7072213fb != eca32a0a3f41d9c6400884f4dc326bf7072213fb ]]
++ for run in 1 2
++ precinct-ties /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/examples/synthetic.csv --a 候選人甲 --b 候選人乙
++ for run in 1 2
++ precinct-ties /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/examples/synthetic.csv --a 候選人甲 --b 候選人乙
++ docker run --rm -v /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/examples/synthetic.csv:/data/input.csv:ro sparrom871/precinct-tie-backend-v2:0.1.0 /data/input.csv --a 候選人甲 --b 候選人乙
+++ docker run --detach --rm -p 127.0.0.1::8000 --entrypoint uvicorn sparrom871/precinct-tie-backend-v2:0.1.0 precinct_ties.api:app --host 0.0.0.0 --port 8000
++ container=46a9bdee324bb65db449b70735297a8969c51a0c82ee1a7b97123007f421226e
++ trap cleanup EXIT
+++ docker port 46a9bdee324bb65db449b70735297a8969c51a0c82ee1a7b97123007f421226e 8000/tcp
++ address=127.0.0.1:32768
++ curl --fail --silent --show-error --retry 12 --retry-all-errors --retry-delay 1 http://127.0.0.1:32768/health
+curl: (56) Recv failure: Connection reset by peer
+{"status":"ok"}+ curl --fail --silent --show-error --form 'file=@/home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/examples/synthetic.csv;type=text/csv' --form-string a=候選人甲 --form-string b=候選人乙 http://127.0.0.1:32768/predict
++ sha256sum /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/docker-api.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/docker.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-1.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-2.json
+71c294125899306588acb8a3a3c96f276b29a32dca3b4fbb2cf4feeb10f636f2  /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/docker-api.json
+f452f4f0faf519874cc0148590ed8405a66e72540a866156f983a4db6df030fc  /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/docker.json
+f452f4f0faf519874cc0148590ed8405a66e72540a866156f983a4db6df030fc  /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-1.json
+f452f4f0faf519874cc0148590ed8405a66e72540a866156f983a4db6df030fc  /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-2.json
++ diff -u /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-1.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-2.json
++ diff -u /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-1.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/docker.json
++ python -m json.tool --sort-keys /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-1.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-normalized.json
++ python -m json.tool --sort-keys /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/docker-api.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/api-normalized.json
++ diff -u /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/local-normalized.json /home/runner/work/precinct-tie-backend-v2/precinct-tie-backend-v2/results/comparison-jECqGs54/api-normalized.json
++ echo 'PASS: both local CLI runs, the Release CLI and the Release API agree.'
+PASS: both local CLI runs, the Release CLI and the Release API agree.
++ cleanup
++ docker logs 46a9bdee324bb65db449b70735297a8969c51a0c82ee1a7b97123007f421226e
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     172.17.0.1:55114 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:55124 - "POST /predict HTTP/1.1" 200 OK
++ docker stop 46a9bdee324bb65db449b70735297a8969c51a0c82ee1a7b97123007f421226e
