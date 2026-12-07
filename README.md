@@ -164,11 +164,24 @@ docker run --rm -p 127.0.0.1:8000:8000 --entrypoint uvicorn sparrom871/precinct-
 
 ## 展示證據
 
-- [本 repo CI](https://github.com/sparrom871-dot/precinct-tie-backend-v2/actions)
-- [目標 Release v0.1.0](https://github.com/sparrom871-dot/precinct-tie-backend-v2/releases/tag/v0.1.0)
-- [正式發布 CI 與比較 artifact](https://github.com/sparrom871-dot/precinct-tie-backend-v2/actions?query=branch%3Av0.1.0)
-- [本 repo PR](https://github.com/sparrom871-dot/precinct-tie-backend-v2/pulls?q=is%3Apr)
-- [前端正式版本](https://github.com/sparrom871-dot/precinct-tie-frontend/releases/tag/v0.1.2)
-- [個人反思](REFLECTION.md)
+正式展示版本：Backend v0.1.0、Frontend v0.1.2。
 
-目前為移植版本，尚未取得本 repo 正式發布與比對結果。正式展示前須實際完成上述驗證，保存日誌與輸出，補上展示 commit SHA、CI run、artifact、本人 PR permalink（及適用的實質 review permalink）。單人組 review 是否豁免依老師確認；不得用舊 repo 或代理人的紀錄冒充本 repo 個人參與證據。
+Backend commit SHA：`eca32a0a3f41d9c6400884f4dc326bf7072213fb`
+
+| 驗證項目 | 結果 |
+| --- | --- |
+| pytest | 8 passed |
+| Docker CLI | PASS |
+| Docker Compose | PASS |
+| Docker Hub Release | PASS |
+| Repeatability | PASS |
+| Replicability：CLI | PASS |
+| Replicability：API | PASS |
+
+- [正式 Release v0.1.0](https://github.com/sparrom871-dot/precinct-tie-backend-v2/releases/tag/v0.1.0)
+- [Tests and Compose](https://github.com/sparrom871-dot/precinct-tie-backend-v2/actions/runs/47898617643)
+- [Docker 發布與 3R 驗證](https://github.com/sparrom871-dot/precinct-tie-backend-v2/actions/runs/47898617419)
+- [完整比較紀錄](https://github.com/sparrom871-dot/precinct-tie-backend-v2/actions/runs/47898617419/artifacts/16095572226)
+- [本人建立的 PR #1](https://github.com/sparrom871-dot/precinct-tie-backend-v2/pull/1)
+- [前端 Release v0.1.2](https://github.com/sparrom871-dot/precinct-tie-frontend/releases/tag/v0.1.2)
+- [個人反思](REFLECTION.md)
