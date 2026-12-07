@@ -1,0 +1,18 @@
+ .dockerignore                                       |  20 [32m+++++++[m[31m--------[m
+ .github/workflows/github_actions.yml.disabled       | 140 [31m-------------------------------------------------------------------------------------------------------[m
+ .gitignore                                          |  20 [32m+++++++++[m[31m------[m
+ Dockerfile                                          |  26 [32m+++++[m[31m---------------[m
+ Makefile                                            | 134 [32m+++++++++++++++++++++[m[31m------------------------------------------------------------------------------[m
+ README.md                                           | 177 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m---[m
+ pyproject.toml                                      |  10 [32m+++[m[31m-----[m
+ pytest.ini                                          |   8 [32m+++[m[31m---[m
+ requirements.txt                                    |  14 [32m+++++[m[31m------[m
+ setup.cfg                                           |  57 [32m++++++++++++[m[31m------------------------------[m
+ src/precinct_ties/__init__.py                       |   7 [32m+[m[31m-----[m
+ src/precinct_ties/logger_config.py                  |  22 [31m-----------------[m
+ src/precinct_ties/precinct_ties.py                  |  12 [31m---------[m
+ src/precinct_ties/scripts/__init__.py               |   0
+ src/precinct_ties/scripts/precinct_ties_script.py   |  13 [31m----------[m
+ tests/integration/test_precinct_ties_integration.py |  14 [31m-----------[m
+ tests/unit/test_precinct_ties.py                    |  14 [31m-----------[m
+ 17 files changed, 258 insertions(+), 430 deletions(-)

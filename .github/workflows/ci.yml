@@ -1,0 +1,27 @@
+name: Tests and Compose
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install ".[test]"
+      - run: python -m pytest -v tests
+      - run: docker compose up --build --wait
+      - run: curl -fsS --retry 10 --retry-all-errors http://127.0.0.1:8501/_stcore/health
+      - run: curl -fsS -F 'file=@examples/synthetic.csv' -F 'a=候選人甲' -F 'b=候選人乙' http://127.0.0.1:8000/predict > docker-api.json
+      - run: |
+          precinct-ties examples/synthetic.csv --a 候選人甲 --b 候選人乙 > local-1.json
+          precinct-ties examples/synthetic.csv --a 候選人甲 --b 候選人乙 > local-2.json
+          cmp local-1.json local-2.json
+          python -c "import json; assert json.load(open('local-1.json', encoding='utf-8')) == json.load(open('docker-api.json', encoding='utf-8'))"
+      - if: always()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down
