@@ -1,0 +1,150 @@
+{
+    "analyzed_precincts": 5,
+    "candidate_a": "\u5019\u9078\u4eba\u7532",
+    "candidate_b": "\u5019\u9078\u4eba\u4e59",
+    "exceedances": 599,
+    "histogram": [
+        {
+            "count": 1,
+            "difference": -2
+        },
+        {
+            "count": 2,
+            "difference": 0
+        },
+        {
+            "count": 1,
+            "difference": 1
+        },
+        {
+            "count": 1,
+            "difference": 12
+        }
+    ],
+    "local_excess": 1.9,
+    "neighbor_mean": 0.1,
+    "neighbors": [
+        {
+            "count": 0,
+            "difference": -10
+        },
+        {
+            "count": 0,
+            "difference": -8
+        },
+        {
+            "count": 0,
+            "difference": -6
+        },
+        {
+            "count": 0,
+            "difference": -4
+        },
+        {
+            "count": 1,
+            "difference": -2
+        },
+        {
+            "count": 0,
+            "difference": 2
+        },
+        {
+            "count": 0,
+            "difference": 4
+        },
+        {
+            "count": 0,
+            "difference": 6
+        },
+        {
+            "count": 0,
+            "difference": 8
+        },
+        {
+            "count": 0,
+            "difference": 10
+        }
+    ],
+    "p_value": 0.059994000599940006,
+    "reference_interval": [
+        -0.4,
+        1.9
+    ],
+    "right_tail_reference": 1.9,
+    "seed": 20261206,
+    "simulation_histogram": [
+        {
+            "count": 4034,
+            "excess": -0.4
+        },
+        {
+            "count": 1583,
+            "excess": -0.3
+        },
+        {
+            "count": 83,
+            "excess": -0.2
+        },
+        {
+            "count": 6,
+            "excess": -0.1
+        },
+        {
+            "count": 1789,
+            "excess": 0.7
+        },
+        {
+            "count": 1624,
+            "excess": 0.8
+        },
+        {
+            "count": 68,
+            "excess": 0.9
+        },
+        {
+            "count": 4,
+            "excess": 1.0
+        },
+        {
+            "count": 210,
+            "excess": 1.8
+        },
+        {
+            "count": 533,
+            "excess": 1.9
+        },
+        {
+            "count": 5,
+            "excess": 2.0
+        },
+        {
+            "count": 61,
+            "excess": 3.0
+        }
+    ],
+    "simulations": 10000,
+    "tie_rate": 0.4,
+    "ties": [
+        {
+            "a": 32,
+            "b": 32,
+            "district": "\u4e59\u5340",
+            "precinct": "001"
+        },
+        {
+            "a": 12,
+            "b": 12,
+            "district": "\u7532\u5340",
+            "precinct": "001"
+        }
+    ],
+    "total_precincts": 6,
+    "zero_zero": [
+        {
+            "a": 0,
+            "b": 0,
+            "district": "\u7532\u5340",
+            "precinct": "004"
+        }
+    ]
+}

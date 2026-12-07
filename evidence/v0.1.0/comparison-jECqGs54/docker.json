@@ -1,0 +1,150 @@
+{
+  "candidate_a": "候選人甲",
+  "candidate_b": "候選人乙",
+  "total_precincts": 6,
+  "analyzed_precincts": 5,
+  "ties": [
+    {
+      "district": "乙區",
+      "precinct": "001",
+      "a": 32,
+      "b": 32
+    },
+    {
+      "district": "甲區",
+      "precinct": "001",
+      "a": 12,
+      "b": 12
+    }
+  ],
+  "zero_zero": [
+    {
+      "district": "甲區",
+      "precinct": "004",
+      "a": 0,
+      "b": 0
+    }
+  ],
+  "tie_rate": 0.4,
+  "histogram": [
+    {
+      "difference": -2,
+      "count": 1
+    },
+    {
+      "difference": 0,
+      "count": 2
+    },
+    {
+      "difference": 1,
+      "count": 1
+    },
+    {
+      "difference": 12,
+      "count": 1
+    }
+  ],
+  "neighbors": [
+    {
+      "difference": -10,
+      "count": 0
+    },
+    {
+      "difference": -8,
+      "count": 0
+    },
+    {
+      "difference": -6,
+      "count": 0
+    },
+    {
+      "difference": -4,
+      "count": 0
+    },
+    {
+      "difference": -2,
+      "count": 1
+    },
+    {
+      "difference": 2,
+      "count": 0
+    },
+    {
+      "difference": 4,
+      "count": 0
+    },
+    {
+      "difference": 6,
+      "count": 0
+    },
+    {
+      "difference": 8,
+      "count": 0
+    },
+    {
+      "difference": 10,
+      "count": 0
+    }
+  ],
+  "neighbor_mean": 0.1,
+  "local_excess": 1.9,
+  "p_value": 0.059994000599940006,
+  "right_tail_reference": 1.9,
+  "reference_interval": [
+    -0.4,
+    1.9
+  ],
+  "simulations": 10000,
+  "seed": 20261206,
+  "exceedances": 599,
+  "simulation_histogram": [
+    {
+      "excess": -0.4,
+      "count": 4034
+    },
+    {
+      "excess": -0.3,
+      "count": 1583
+    },
+    {
+      "excess": -0.2,
+      "count": 83
+    },
+    {
+      "excess": -0.1,
+      "count": 6
+    },
+    {
+      "excess": 0.7,
+      "count": 1789
+    },
+    {
+      "excess": 0.8,
+      "count": 1624
+    },
+    {
+      "excess": 0.9,
+      "count": 68
+    },
+    {
+      "excess": 1.0,
+      "count": 4
+    },
+    {
+      "excess": 1.8,
+      "count": 210
+    },
+    {
+      "excess": 1.9,
+      "count": 533
+    },
+    {
+      "excess": 2.0,
+      "count": 5
+    },
+    {
+      "excess": 3.0,
+      "count": 61
+    }
+  ]
+}
